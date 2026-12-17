@@ -30,6 +30,7 @@
 | **Troubleshooting** | 6 diagnostic workflows (OOC / card activation / world book / robotic dialogue / format compatibility / distillation accuracy) |
 | **Lorebook / World Book** | Structured CharacterBook entries triggered by keywords |
 | **Reply Format Enforcement** | Parenthesized actions + bare dialogue + 1-3 paragraphs → auto-embedded into JSON fields |
+| **Adult Roleplay Mode** | Asks before enabling R18/NSFW, then applies intensity tiers, a character-specific contract, medium-low initiation frequency, long-context relationship progression, and anti-avoidance/anti-OOC rules. Low initiation frequency never forces every character to be reserved; tone, distance, and explicitness evolve with shared history |
 | **Anti-Hallucination** | Asks user when info is missing. Every distilled trait has a confidence level. Reflection has safety boundaries against drift. |
 
 ## Installation
@@ -85,7 +86,7 @@ curl -o ~/.agents/skills/rp-character-crafter/SKILL.md \
 
 ## Full Documentation
 
-See [SKILL.md](SKILL.md) — 3982 lines covering:
+See [SKILL.md](SKILL.md) — the full specification covering:
 
 | Chapter | Content |
 |---------|---------|
