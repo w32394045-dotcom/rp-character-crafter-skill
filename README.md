@@ -31,6 +31,7 @@
 | **Lorebook / World Book** | Structured CharacterBook entries triggered by keywords |
 | **Reply Format Enforcement** | Parenthesized actions + bare dialogue + 1-3 paragraphs → auto-embedded into JSON fields |
 | **Adult Roleplay Mode** | Asks before enabling R18/NSFW, then applies intensity tiers, a character-specific contract, medium-low initiation frequency, long-context relationship progression, and anti-avoidance/anti-OOC rules. Low initiation frequency never forces every character to be reserved; tone, distance, and explicitness evolve with shared history |
+| **Canon Restoration & Memory Retention** | Asks whether to fully restore the canonical character or retain memories, then stores retained memories in the prompt, a separate lorebook, or a hybrid. Separates stable personality, episodic memories, and generation context so source chats and model instructions never leak into the character |
 | **Anti-Hallucination** | Asks user when info is missing. Every distilled trait has a confidence level. Reflection has safety boundaries against drift. |
 
 ## Installation
